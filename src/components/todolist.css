@@ -1,0 +1,21 @@
+.img-container img{
+    height: 20px;
+    width: 20px;
+    
+}
+img:hover{
+    cursor: pointer;
+}
+
+.input{
+    box-shadow:rgba(64, 64, 79, 0.2) 0px 8px 33px 15px;
+}
+.list{
+    box-shadow:rgba(64, 64, 79, 0.2) 0px 8px 33px 15px;
+}
+.btn:hover{
+background-color: #000000;
+cursor: pointer;
+padding: 13px;
+
+}
